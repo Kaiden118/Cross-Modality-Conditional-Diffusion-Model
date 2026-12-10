@@ -1,4 +1,5 @@
 # Cross-Modality Conditional Diffusion (T1 & T2 MRI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24914241.svg)](https://doi.org/10.5281/zenodo.24914241)
 
 This project implements a cross-modality medical image translation framework based on the Denoising Diffusion Probabilistic Model (DDPM), specifically designed for generating between corresponding T1-weighted images and T2-weighted MRI scans.
 
